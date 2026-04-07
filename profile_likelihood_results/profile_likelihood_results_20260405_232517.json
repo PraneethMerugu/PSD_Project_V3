@@ -1,0 +1,434 @@
+[
+  {
+    "true_params": {
+      "gamma": 1.0,
+      "D": 1.0
+    },
+    "best_fit": {
+      "gamma": 1.8369927637300711,
+      "D": 0.5,
+      "loss": 0.12670528055143682
+    },
+    "gamma_ci": {
+      "best_fit": 0.5,
+      "ci_68": [
+        null,
+        null
+      ],
+      "ci_90": [
+        null,
+        null
+      ],
+      "ci_95": [
+        null,
+        null
+      ]
+    },
+    "D_ci": {
+      "best_fit": 0.5,
+      "ci_68": [
+        null,
+        null
+      ],
+      "ci_90": [
+        null,
+        null
+      ],
+      "ci_95": [
+        null,
+        null
+      ]
+    },
+    "identifiability_assessment": {
+      "gamma_is_identifiable": false,
+      "D_is_identifiable": false,
+      "gamma_in_ci_95": false,
+      "D_in_ci_95": false
+    },
+    "figure_path": "/Users/praneethmerugu/Documents/Jiang/PSD_Project_V3/profile_likelihood_results/profile_likelihood_gamma1.0_D1.0.png"
+  },
+  {
+    "true_params": {
+      "gamma": 1.0,
+      "D": 2.0
+    },
+    "best_fit": {
+      "gamma": 2.089680710395573,
+      "D": 0.5000000000000002,
+      "loss": 0.03447128029186297
+    },
+    "gamma_ci": {
+      "best_fit": 0.589680710395573,
+      "ci_68": [
+        null,
+        null
+      ],
+      "ci_90": [
+        null,
+        null
+      ],
+      "ci_95": [
+        null,
+        null
+      ]
+    },
+    "D_ci": {
+      "best_fit": 0.5,
+      "ci_68": [
+        null,
+        null
+      ],
+      "ci_90": [
+        null,
+        null
+      ],
+      "ci_95": [
+        null,
+        null
+      ]
+    },
+    "identifiability_assessment": {
+      "gamma_is_identifiable": false,
+      "D_is_identifiable": false,
+      "gamma_in_ci_95": false,
+      "D_in_ci_95": false
+    },
+    "figure_path": "/Users/praneethmerugu/Documents/Jiang/PSD_Project_V3/profile_likelihood_results/profile_likelihood_gamma1.0_D2.0.png"
+  },
+  {
+    "true_params": {
+      "gamma": 1.0,
+      "D": 3.0
+    },
+    "best_fit": {
+      "gamma": 2.2193713018176005,
+      "D": 0.5690268006056141,
+      "loss": 0.017986236607375503
+    },
+    "gamma_ci": {
+      "best_fit": 0.7193713018176005,
+      "ci_68": [
+        null,
+        null
+      ],
+      "ci_90": [
+        null,
+        null
+      ],
+      "ci_95": [
+        null,
+        null
+      ]
+    },
+    "D_ci": {
+      "best_fit": 0.5,
+      "ci_68": [
+        null,
+        null
+      ],
+      "ci_90": [
+        null,
+        null
+      ],
+      "ci_95": [
+        null,
+        null
+      ]
+    },
+    "identifiability_assessment": {
+      "gamma_is_identifiable": false,
+      "D_is_identifiable": false,
+      "gamma_in_ci_95": false,
+      "D_in_ci_95": false
+    },
+    "figure_path": "/Users/praneethmerugu/Documents/Jiang/PSD_Project_V3/profile_likelihood_results/profile_likelihood_gamma1.0_D3.0.png"
+  },
+  {
+    "true_params": {
+      "gamma": 2.0,
+      "D": 1.0
+    },
+    "best_fit": {
+      "gamma": 1.9312438430916694,
+      "D": 0.5000000000000044,
+      "loss": 0.11020995603008042
+    },
+    "gamma_ci": {
+      "best_fit": 0.5,
+      "ci_68": [
+        null,
+        null
+      ],
+      "ci_90": [
+        null,
+        null
+      ],
+      "ci_95": [
+        null,
+        null
+      ]
+    },
+    "D_ci": {
+      "best_fit": 0.5,
+      "ci_68": [
+        null,
+        null
+      ],
+      "ci_90": [
+        null,
+        null
+      ],
+      "ci_95": [
+        null,
+        null
+      ]
+    },
+    "identifiability_assessment": {
+      "gamma_is_identifiable": false,
+      "D_is_identifiable": false,
+      "gamma_in_ci_95": false,
+      "D_in_ci_95": false
+    },
+    "figure_path": "/Users/praneethmerugu/Documents/Jiang/PSD_Project_V3/profile_likelihood_results/profile_likelihood_gamma2.0_D1.0.png"
+  },
+  {
+    "true_params": {
+      "gamma": 2.0,
+      "D": 2.0
+    },
+    "best_fit": {
+      "gamma": 2.003518950565953,
+      "D": 0.5,
+      "loss": 0.15905109714387308
+    },
+    "gamma_ci": {
+      "best_fit": 0.5035189505659532,
+      "ci_68": [
+        null,
+        null
+      ],
+      "ci_90": [
+        null,
+        null
+      ],
+      "ci_95": [
+        null,
+        null
+      ]
+    },
+    "D_ci": {
+      "best_fit": 0.5,
+      "ci_68": [
+        null,
+        null
+      ],
+      "ci_90": [
+        null,
+        null
+      ],
+      "ci_95": [
+        null,
+        null
+      ]
+    },
+    "identifiability_assessment": {
+      "gamma_is_identifiable": false,
+      "D_is_identifiable": false,
+      "gamma_in_ci_95": false,
+      "D_in_ci_95": false
+    },
+    "figure_path": "/Users/praneethmerugu/Documents/Jiang/PSD_Project_V3/profile_likelihood_results/profile_likelihood_gamma2.0_D2.0.png"
+  },
+  {
+    "true_params": {
+      "gamma": 2.0,
+      "D": 3.0
+    },
+    "best_fit": {
+      "gamma": 2.185994218469387,
+      "D": 0.5000000000000104,
+      "loss": 0.09750686199196161
+    },
+    "gamma_ci": {
+      "best_fit": 0.685994218469387,
+      "ci_68": [
+        null,
+        null
+      ],
+      "ci_90": [
+        null,
+        null
+      ],
+      "ci_95": [
+        null,
+        null
+      ]
+    },
+    "D_ci": {
+      "best_fit": 0.5,
+      "ci_68": [
+        null,
+        null
+      ],
+      "ci_90": [
+        null,
+        null
+      ],
+      "ci_95": [
+        null,
+        null
+      ]
+    },
+    "identifiability_assessment": {
+      "gamma_is_identifiable": false,
+      "D_is_identifiable": false,
+      "gamma_in_ci_95": false,
+      "D_in_ci_95": false
+    },
+    "figure_path": "/Users/praneethmerugu/Documents/Jiang/PSD_Project_V3/profile_likelihood_results/profile_likelihood_gamma2.0_D3.0.png"
+  },
+  {
+    "true_params": {
+      "gamma": 3.0,
+      "D": 1.0
+    },
+    "best_fit": {
+      "gamma": 1.9126493003970468,
+      "D": 0.5000000000000003,
+      "loss": 0.18175557248967714
+    },
+    "gamma_ci": {
+      "best_fit": 0.5,
+      "ci_68": [
+        null,
+        null
+      ],
+      "ci_90": [
+        null,
+        null
+      ],
+      "ci_95": [
+        null,
+        null
+      ]
+    },
+    "D_ci": {
+      "best_fit": 0.5,
+      "ci_68": [
+        null,
+        null
+      ],
+      "ci_90": [
+        null,
+        null
+      ],
+      "ci_95": [
+        null,
+        null
+      ]
+    },
+    "identifiability_assessment": {
+      "gamma_is_identifiable": false,
+      "D_is_identifiable": false,
+      "gamma_in_ci_95": false,
+      "D_in_ci_95": false
+    },
+    "figure_path": "/Users/praneethmerugu/Documents/Jiang/PSD_Project_V3/profile_likelihood_results/profile_likelihood_gamma3.0_D1.0.png"
+  },
+  {
+    "true_params": {
+      "gamma": 3.0,
+      "D": 2.0
+    },
+    "best_fit": {
+      "gamma": 2.277201763406742,
+      "D": 0.7103048411827384,
+      "loss": 0.07812382748661464
+    },
+    "gamma_ci": {
+      "best_fit": 0.7772017634067421,
+      "ci_68": [
+        null,
+        null
+      ],
+      "ci_90": [
+        null,
+        null
+      ],
+      "ci_95": [
+        null,
+        null
+      ]
+    },
+    "D_ci": {
+      "best_fit": 0.5,
+      "ci_68": [
+        null,
+        null
+      ],
+      "ci_90": [
+        null,
+        null
+      ],
+      "ci_95": [
+        null,
+        null
+      ]
+    },
+    "identifiability_assessment": {
+      "gamma_is_identifiable": false,
+      "D_is_identifiable": false,
+      "gamma_in_ci_95": false,
+      "D_in_ci_95": false
+    },
+    "figure_path": "/Users/praneethmerugu/Documents/Jiang/PSD_Project_V3/profile_likelihood_results/profile_likelihood_gamma3.0_D2.0.png"
+  },
+  {
+    "true_params": {
+      "gamma": 3.0,
+      "D": 3.0
+    },
+    "best_fit": {
+      "gamma": 2.4062935857221484,
+      "D": 1.0625440163583473,
+      "loss": 0.09452036106342238
+    },
+    "gamma_ci": {
+      "best_fit": 0.9062935857221484,
+      "ci_68": [
+        null,
+        null
+      ],
+      "ci_90": [
+        null,
+        null
+      ],
+      "ci_95": [
+        null,
+        null
+      ]
+    },
+    "D_ci": {
+      "best_fit": 0.5,
+      "ci_68": [
+        null,
+        null
+      ],
+      "ci_90": [
+        null,
+        null
+      ],
+      "ci_95": [
+        null,
+        null
+      ]
+    },
+    "identifiability_assessment": {
+      "gamma_is_identifiable": false,
+      "D_is_identifiable": false,
+      "gamma_in_ci_95": false,
+      "D_in_ci_95": false
+    },
+    "figure_path": "/Users/praneethmerugu/Documents/Jiang/PSD_Project_V3/profile_likelihood_results/profile_likelihood_gamma3.0_D3.0.png"
+  }
+]

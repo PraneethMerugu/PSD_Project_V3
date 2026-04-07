@@ -1,0 +1,227 @@
+[
+  {
+    "true": {
+      "gamma": 1.0,
+      "D": 1.0
+    },
+    "single_stage": {
+      "gamma": 1.8369927637300711,
+      "D": 0.5,
+      "loss": 0.12670528055143682,
+      "gamma_error": 0.8369927637300711,
+      "D_error": 0.5,
+      "gamma_error_pct": 83.69927637300711,
+      "D_error_pct": 50.0
+    },
+    "two_stage": {
+      "gamma": 2.25,
+      "D": 2.25,
+      "loss": Infinity,
+      "gamma_error": 1.25,
+      "D_error": 1.25,
+      "gamma_error_pct": 125.0,
+      "D_error_pct": 125.0
+    },
+    "winner": "single_stage"
+  },
+  {
+    "true": {
+      "gamma": 1.0,
+      "D": 2.0
+    },
+    "single_stage": {
+      "gamma": 2.089680710395573,
+      "D": 0.5000000000000002,
+      "loss": 0.03447128029186297,
+      "gamma_error": 1.089680710395573,
+      "D_error": 1.4999999999999998,
+      "gamma_error_pct": 108.9680710395573,
+      "D_error_pct": 74.99999999999999
+    },
+    "two_stage": {
+      "gamma": 2.25,
+      "D": 2.25,
+      "loss": Infinity,
+      "gamma_error": 1.25,
+      "D_error": 0.25,
+      "gamma_error_pct": 125.0,
+      "D_error_pct": 12.5
+    },
+    "winner": "two_stage"
+  },
+  {
+    "true": {
+      "gamma": 1.0,
+      "D": 3.0
+    },
+    "single_stage": {
+      "gamma": 2.2193713018176005,
+      "D": 0.5690268006056141,
+      "loss": 0.017986236607375503,
+      "gamma_error": 1.2193713018176005,
+      "D_error": 2.430973199394386,
+      "gamma_error_pct": 121.93713018176004,
+      "D_error_pct": 81.03243997981288
+    },
+    "two_stage": {
+      "gamma": 2.25,
+      "D": 2.25,
+      "loss": Infinity,
+      "gamma_error": 1.25,
+      "D_error": 0.75,
+      "gamma_error_pct": 125.0,
+      "D_error_pct": 25.0
+    },
+    "winner": "two_stage"
+  },
+  {
+    "true": {
+      "gamma": 2.0,
+      "D": 1.0
+    },
+    "single_stage": {
+      "gamma": 1.9312438430916694,
+      "D": 0.5000000000000044,
+      "loss": 0.11020995603008042,
+      "gamma_error": 0.06875615690833059,
+      "D_error": 0.49999999999999556,
+      "gamma_error_pct": 3.4378078454165295,
+      "D_error_pct": 49.99999999999956
+    },
+    "two_stage": {
+      "gamma": 2.25,
+      "D": 2.25,
+      "loss": Infinity,
+      "gamma_error": 0.25,
+      "D_error": 1.25,
+      "gamma_error_pct": 12.5,
+      "D_error_pct": 125.0
+    },
+    "winner": "single_stage"
+  },
+  {
+    "true": {
+      "gamma": 2.0,
+      "D": 2.0
+    },
+    "single_stage": {
+      "gamma": 2.003518950565953,
+      "D": 0.5,
+      "loss": 0.15905109714387308,
+      "gamma_error": 0.003518950565953194,
+      "D_error": 1.5,
+      "gamma_error_pct": 0.1759475282976597,
+      "D_error_pct": 75.0
+    },
+    "two_stage": {
+      "gamma": 2.25,
+      "D": 2.25,
+      "loss": Infinity,
+      "gamma_error": 0.25,
+      "D_error": 0.25,
+      "gamma_error_pct": 12.5,
+      "D_error_pct": 12.5
+    },
+    "winner": "two_stage"
+  },
+  {
+    "true": {
+      "gamma": 2.0,
+      "D": 3.0
+    },
+    "single_stage": {
+      "gamma": 2.185994218469387,
+      "D": 0.5000000000000104,
+      "loss": 0.09750686199196161,
+      "gamma_error": 0.18599421846938702,
+      "D_error": 2.4999999999999893,
+      "gamma_error_pct": 9.299710923469352,
+      "D_error_pct": 83.33333333333299
+    },
+    "two_stage": {
+      "gamma": 2.25,
+      "D": 2.25,
+      "loss": Infinity,
+      "gamma_error": 0.25,
+      "D_error": 0.75,
+      "gamma_error_pct": 12.5,
+      "D_error_pct": 25.0
+    },
+    "winner": "two_stage"
+  },
+  {
+    "true": {
+      "gamma": 3.0,
+      "D": 1.0
+    },
+    "single_stage": {
+      "gamma": 1.9126493003970468,
+      "D": 0.5000000000000003,
+      "loss": 0.18175557248967714,
+      "gamma_error": 1.0873506996029532,
+      "D_error": 0.49999999999999967,
+      "gamma_error_pct": 36.24502332009844,
+      "D_error_pct": 49.999999999999964
+    },
+    "two_stage": {
+      "gamma": 2.25,
+      "D": 2.25,
+      "loss": Infinity,
+      "gamma_error": 0.75,
+      "D_error": 1.25,
+      "gamma_error_pct": 25.0,
+      "D_error_pct": 125.0
+    },
+    "winner": "single_stage"
+  },
+  {
+    "true": {
+      "gamma": 3.0,
+      "D": 2.0
+    },
+    "single_stage": {
+      "gamma": 2.277201763406742,
+      "D": 0.7103048411827384,
+      "loss": 0.07812382748661464,
+      "gamma_error": 0.7227982365932579,
+      "D_error": 1.2896951588172616,
+      "gamma_error_pct": 24.0932745531086,
+      "D_error_pct": 64.48475794086308
+    },
+    "two_stage": {
+      "gamma": 2.25,
+      "D": 2.25,
+      "loss": Infinity,
+      "gamma_error": 0.75,
+      "D_error": 0.25,
+      "gamma_error_pct": 25.0,
+      "D_error_pct": 12.5
+    },
+    "winner": "two_stage"
+  },
+  {
+    "true": {
+      "gamma": 3.0,
+      "D": 3.0
+    },
+    "single_stage": {
+      "gamma": 2.4062935857221484,
+      "D": 1.0625440163583473,
+      "loss": 0.09452036106342238,
+      "gamma_error": 0.5937064142778516,
+      "D_error": 1.9374559836416527,
+      "gamma_error_pct": 19.790213809261722,
+      "D_error_pct": 64.58186612138842
+    },
+    "two_stage": {
+      "gamma": 2.25,
+      "D": 2.25,
+      "loss": Infinity,
+      "gamma_error": 0.75,
+      "D_error": 0.75,
+      "gamma_error_pct": 25.0,
+      "D_error_pct": 25.0
+    },
+    "winner": "two_stage"
+  }
+]

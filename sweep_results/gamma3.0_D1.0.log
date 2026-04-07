@@ -1,0 +1,10 @@
+Initializing multi-ROI pipeline (n_rois=3)...
+Running multi-ROI pipeline (gamma=3.0, D=1.0, t=1.0, ROIs=3)...
+
+Results (averaged over 3 ROIs):
+  Fitted gamma: 0.500000 (True: 3.0)
+  Fitted D: 2.077619 (True: 1.0)
+  Loss: 1.066737e+01
+  Converged: True
+  P0: 0.057564
+Done.
